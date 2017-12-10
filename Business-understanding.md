@@ -23,8 +23,8 @@ There are multiple organisations which possibly could benefit from our project: 
 5. We will not spend any money directly on the project (there will be only electricity costs etc). Hopefully we find interesting results from the project and get new knowledge.
 
 # Defining goals
-1) Build a movie recommendation system that gives user personal movie recommendations based on the previous movies that the user has seen and rated
-2) Finding all kinds of interesting facts that might benefit for example for movie producers or simply give interest reading time for regular persons
+1) Build a movie recommendation system that gives user personal movie recommendations based on the previous movies that the user has seen and rated.
+2) Finding all kinds of interesting facts that might benefit for example for movie producers or simply give interest reading time for regular persons.
 
-1) This goal is successful if people got recommended movies that they later enjoyed
+1) This goal is successful if people got recommended movies that they later enjoyed.
 2) Our project probably won’t reach movie producers so it has already been successful if people like reading the results that we found.
